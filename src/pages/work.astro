@@ -1,0 +1,28 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<BaseLayout title="Work — Lulu Linders" description="Selected writing projects by Lulu Linders">
+  <Header current="/work" />
+  <main class="main content">
+    <section class="stack" style="--stack-gap: 1.5rem;">
+      <h1>Work</h1>
+      <ul class="card-list">
+        <li class="card">
+          <h3>Project One — Essay Title</h3>
+          <p>A thoughtful essay on contemporary culture and identity. Published in Example Magazine, 2024.</p>
+        </li>
+        <li class="card">
+          <h3>Project Two — Short Story</h3>
+          <p>An intimate short story exploring memory, place, and language. Featured in Fiction Journal, 2023.</p>
+        </li>
+        <li class="card">
+          <h3>Project Three — Review</h3>
+          <p>A concise review of a recent book, focusing on form and voice. Commissioned by Arts Weekly, 2025.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

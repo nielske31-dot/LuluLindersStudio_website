@@ -1,0 +1,22 @@
+---
+// Base layout component.
+// Provides HTML scaffolding, metadata, and global styles.
+import "../styles/global.css";
+const { title = "Lulu Linders — writer", description = "Portfolio of writer Lulu Linders" } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <title>{title}</title>
+
+    {/* Load fonts: using system defaults to keep it minimal. You can self-host later if needed. */}
+  </head>
+  <body class="site">
+    <slot />
+  </body>
+</html>

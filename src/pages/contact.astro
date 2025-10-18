@@ -1,0 +1,15 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<BaseLayout title="Contact — Lulu Linders" description="Contact Lulu Linders">
+  <Header current="/contact" />
+  <main class="main content">
+    <section class="stack" style="--stack-gap: 1rem;">
+      <h1>Contact</h1>
+      <p>For commissions and inquiries, please email <a href="mailto:contact@example.com">contact@example.com</a>.</p>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

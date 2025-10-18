@@ -1,0 +1,31 @@
+---
+// Header with brand (top-left) and primary navigation
+const { current = "/" } = Astro.props;
+const isCurrent = (href) => (current === href ? { 'aria-current': 'page' } : {});
+---
+<header class="site-header">
+  <div class="navigation-header">
+    <div class="brand">
+      <span class="name"><a href="/">Lulu Linders</a></span>
+      <span class="role"></span>
+    </div>
+    <nav class="nav" aria-label="Main">
+      <a href="/" {...isCurrent('/')}>Home</a>
+      <a href="/work" {...isCurrent('/work')}>Work</a>
+      <a href="/about" {...isCurrent('/about')}>About</a>
+      <a href="/contact" {...isCurrent('/contact')}>Contact</a>
+    </nav>
+  </div>
+
+    <nav class="header-content nav">
+        <h1>Lulu Linders</h1>
+        <p class="lede">
+            <a href="#Boekenkastjes">Boekenkastjes</a><br>
+            <a href="#Werkelijk-NU">Werkelijk NU</a><br>
+            <a href="#Dromen-over-Wonen">Dromen over Wonen</a><br>
+            <a href="#Het-Huis-van-Lulu">Het Huis van Lulu</a><br>
+            <a href="#Wild">Wild</a><br>
+            <a href="#Buiten">Buiten</a>
+        </p>
+    </nav>
+</header>

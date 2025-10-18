@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+<BaseLayout title="About — Lulu Linders" description="About writer Lulu Linders">
+  <Header current="/about" />
+  <main class="main content">
+    <article class="stack" style="--stack-gap: 1rem; max-width: 65ch;">
+      <h1>About</h1>
+      <p>
+        Lulu Linders is a writer based in [City]. She focuses on essays and fiction,
+        exploring language, memory, and the everyday. Her work has appeared in [Publications].
+      </p>
+      <p>
+        This is a short placeholder bio you can replace later with your own text. Keep it concise
+        and clear, with 2–3 short paragraphs.
+      </p>
+    </article>
+  </main>
+  <Footer />
+</BaseLayout>

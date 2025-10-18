@@ -1,0 +1,18 @@
+{
+  "name": "lulu-linders-portfolio",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "test": "astro preferences disable devToolbar",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "astro": "^4.15.0"
+  }
+}
